@@ -55,7 +55,8 @@ async function startServer() {
 
     const port = Number(process.env.PORT) || 5000;
     httpServer.listen(port, () => {
-      console.log(`Server running on http://localhost:${port}`);
+    //  console.log(`Server running on http://localhost:${port}`);
+      console.log(`Server running`);
     });
   } catch (error) {
     console.error('Server startup failed:', error.message);
